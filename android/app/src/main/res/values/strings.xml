@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SyncMusic</string>
+    <string name="widget_description">Музыка друзей и сигналы в реальном времени</string>
+</resources>
