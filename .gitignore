@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+.env.local
+.env*.local
+src-tauri/target/
+android/.gradle/
+android/app/build/
+android/local.properties
+.DS_Store
